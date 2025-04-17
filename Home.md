@@ -19,6 +19,13 @@ Throughout the game, events will be logged to the terminal via stdout — e.g., 
 * LED row
 * RGB LED
 
-# 3. Team
+# 3. Hardware used
+MicroZed_APO board
+![image](https://github.com/user-attachments/assets/6cb30103-6131-4dd0-acfb-5f502d133719)
+
+
+
+# 4. Team
 * Veronica Marie Ohrazdová
 * Duc Minh Nguyen
+
