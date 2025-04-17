@@ -17,7 +17,7 @@ RGB LED will be used to indicate the state of the game: green for running, red f
 
 Throughout the game, events will be logged to the terminal via stdout — e.g., when a pellet is collected, a ghost is encountered, or when a power-up is activated. This logging will help with debugging and provide insight into the game's internal state.
 
-# Peripherals used
+# 2. Peripherals used
 * Graphical display
 * Rotary knobs for movement, pressing these knobs will pause or restart the game
 * LED row
