@@ -4,16 +4,12 @@ The well-known game Pacman. The player controls Pacman, whose goal is to collect
 The display will be used to render the game maze, including walls, pellets, Pacman, and ghosts. The layout will be simple pixel graphics resembling the classic arcade design. Pacman's current score and remaining lives will also be shown.
 
 Controls will be handled via rotary encoders:
-
-One rotary encoder will control the movement direction of Pacman (up/down/left/right).
-
-An additional button press will be used to pause the game or start a new game.
+* One rotary encoder will control the movement direction of Pacman (up/down/left/right).
+* An additional button press will be used to pause the game or start a new game.
 
 LEDs will serve as game indicators:
-
-A row of LEDs may represent remaining lives.
-
-RGB LED will be used to indicate the state of the game: green for running, red for game over, blue when power-up is active.
+* A row of LEDs may represent remaining lives.
+* RGB LED will be used to indicate the state of the game: green for running, red for game over, blue when power-up is active.
 
 Throughout the game, events will be logged to the terminal via stdout — e.g., when a pellet is collected, a ghost is encountered, or when a power-up is activated. This logging will help with debugging and provide insight into the game's internal state.
 
