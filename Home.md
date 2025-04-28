@@ -14,7 +14,7 @@ LEDs will serve as game indicators:
 Throughout the game, events will be logged to the terminal via stdout — e.g., when a pellet is collected, a ghost is encountered, or when a power-up is activated. This logging will help with debugging and provide insight into the game's internal state.
 
 Before the game starts, a text-based menu will be shown on the graphical display and logged to the terminal. The player will be able to:
-S* tart a new game
+* Start a new game
 * View the high score table
 * Exit the game
 
