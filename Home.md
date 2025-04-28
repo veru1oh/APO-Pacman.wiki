@@ -13,6 +13,22 @@ LEDs will serve as game indicators:
 
 Throughout the game, events will be logged to the terminal via stdout — e.g., when a pellet is collected, a ghost is encountered, or when a power-up is activated. This logging will help with debugging and provide insight into the game's internal state.
 
+Before the game starts, a text-based menu will be shown on the graphical display and logged to the terminal. The player will be able to:
+S* tart a new game
+* View the high score table
+* Exit the game
+
+Navigation through the menu will be done using the rotary encoders:
+* One rotary encoder will move between menu options (up/down).
+* A button press (on the encoder or separate button) will confirm the selection.
+
+After the game ends, if the player achieves a high score, they will be prompted to enter their name for the high score table. Name input will also be handled via the rotary encoders:
+* One rotary encoder will scroll through characters (A–Z, 0–9, blank).
+* Button press will confirm the current character and move to the next position.
+* After entering the name, the new record will be saved.
+
+The high score table (top 5 scores) will be displayed as a simple text table on the graphical display and logged to the terminal.
+
 # 2. Peripherals used
 * Graphical display
 * Rotary knobs for movement, pressing these knobs will pause or restart the game
